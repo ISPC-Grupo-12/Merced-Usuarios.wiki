@@ -1,8 +1,8 @@
 # Integrantes y sus actividades desarrolladas
 ## Daniela Romero
-Diseñó el Diagrama Entidad-Relación (DER) y desarrolló el modelo relacional a partir del script DDL (Data Definition Language).
+Diseñó el Diagrama Entidad-Relación (DER), desarrolló el modelo relacional a partir del script DDL (Data Definition Language) y documentó el diseño de la base de datos tanto en la wiki del repositorio como en un informe PDF.
 ## Jonathan Marcelo Viera
-Documentó el diseño de la base de datos tanto en la wiki del repositorio como en un informe PDF.
+
 ## Lara Gele
 Creó el diagrama de clases UML, redactó su documentación técnica en la wiki y en PDF. Además, implementó las validaciones y algunos métodos clave del sistema de consola en Python.
 ## Luciano Nazareno Di Leo Rodriguez
