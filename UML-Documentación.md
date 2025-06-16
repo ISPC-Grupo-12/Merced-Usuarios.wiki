@@ -89,12 +89,12 @@ La creación de este diagrama tiene la intención de guiar y estructurar el mode
 
      * validar_str(cadena): asegura que el campo no esté vacío ni contenga caracteres inválidos.
 
-### Relaciones entre las clases
-## Menu a Usuario: es una relación 1 a 1 donde el menu mantiene el usuario activo.
-## Usuario  a Rol: es una relación 1 a 1 donde el usuario solo posee un tipo de rol.
-## Menu a Gestor_usuario: es una relación 1 a 1 donde el menu utiliza los métodos del Gestor.
-## Menu a Validador: es una relación 1 a 1 donde el menu utiliza los metodos del validador a la hora de modificar u crear los datos.
-## Gestor_usuario a Usuario: es una relación 1 a 1 o muchos donde el Gestor gestiona todos los usuarios registrados en el sistema.
+# Relaciones entre las clases
+*  Menu a Usuario: es una relación 1 a 1 donde el menu mantiene el usuario activo.
+*  Usuario  a Rol: es una relación 1 a 1 donde el usuario solo posee un tipo de rol.
+*  Menu a Gestor_usuario: es una relación 1 a 1 donde el menu utiliza los métodos del Gestor.
+*  Menu a Validador: es una relación 1 a 1 donde el menu utiliza los metodos del validador a la hora de modificar u crear los datos.
+* Gestor_usuario a Usuario: es una relación 1 a 1 o muchos donde el Gestor gestiona todos los usuarios registrados en el sistema.
 
 # Observaciones finales
 * No se crearon las clases Usuario_admin ni Usuario_estándar con una relación de herencia a la clase Usuario debido a: no presentan diferencias estructurales (comparten metodos y atributos), la implementacion del atributo **rol** que evito la extencion inecesaria de codigo ya que permite distinguir y limitar el acceso de los usuarios segun sus roles.
