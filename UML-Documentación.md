@@ -1,4 +1,5 @@
-![UML_gestor_usuarios drawio](https://github.com/user-attachments/assets/94b7bb89-f1dc-40bc-b2ee-98f421afe706)
+![Diagrama_clases_merced drawio](https://github.com/user-attachments/assets/41a8868d-7ed5-4565-ad18-9c09c4e2a5de)
+
 
 # Objetivo del diagrama de clases
 La creación de este diagrama tiene la intención de guiar y estructurar el modelo de POO que será utilizado para crear un sistema de consola en Python. En él se presentan diferentes clases con sus respectivos atributos, métodos y relaciones. El sistema de consola está basado en un programa para la gestión de usuarios de la tienda de ropa Merced basados en su rol.
